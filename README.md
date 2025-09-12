@@ -1,24 +1,42 @@
-<img align="right" height="100" src="https://i.pinimg.com/originals/e4/26/70/e426702edf874b181aced1e2fa5c6cde.gif"  />
+<div align="center">
+  <img height="150" src="https://duckly.com/blog/content/images/2021/09/how-to-start.gif"  />
+</div>
 
 ###
 
-<h1 align="left">Olá 👋 Tudo bem?</h1>
+<div align="center">
+  <a href="www.linkedin.com/in/rafael-de-oliveira-alves-90b0ba365" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
+  </a>
+  <a href="https://www.instagram.com/rafa_oliveira087/?igsh=anBneWk1OHdmb3Ix&utm_source=qr" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="instagram logo"  />
+  </a>
+  <a href="rafaeldeoliveiraalves966@gmail.com" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="gmail logo"  />
+  </a>
+</div>
 
 ###
 
-<p align="left">Meu nome é Rafael de Oliveira Alves<br>Tenho 21 anos <br> Sou de Campinas SP 📍</p>
+<div align="center">
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=Rafaeldeoliveira87.Rafaeldeoliveira87&"  />
+</div>
 
 ###
 
-<h2 align="left">Sobre mim</h2>
+<h1 align="center">Olá , Tudo bem? 👋</h1>
 
 ###
 
-<p align="left">🎲 Tenho muito interesse nas areas de Analise de dados e desenvolvimento de software<br>📚 Atualemente estou cursando Ciência da computação na UNIP<br>🎯 Meu Objetivo é Trabalhar com analise de dados</p>
+<h3 align="left">👩‍💻  About Me</h3>
 
 ###
 
-<h2 align="left">Tecnologias:</h2>
+<p align="left">Meu nome é Rafael de Oliveira Alves<br>Tenho 21 anos<br>Sou de Campinas SP 📍<br><br>- 🔭 Sou estagiario na área de analise de dados na John Deere<br>- 📚 Estou cursando Ciência da Computação na Unip<br>- ⚡ Gosto de explorar novas tecnologias e áreas.</p>
+
+###
+
+<h3 align="left">🛠 Language and tools</h3>
 
 ###
 
@@ -28,16 +46,17 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="java logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css logo"  />
+  <img width="12" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
 </div>
 
 ###
 
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rafaeldeoliveira87/Rafaeldeoliveira87/output/pacman-contribution-graph-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Rafaeldeoliveira87/Rafaeldeoliveira87/output/pacman-contribution-graph.svg">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/Rafaeldeoliveira87/Rafaeldeoliveira87/output/pacman-contribution-graph.svg">
-</picture>
+<h3 align="left">🔥   My Stats :</h3>
 
 ###
 
@@ -48,10 +67,10 @@
 
 ###
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/linkedin/default.svg" width="52" height="40" alt="linkedin logo"  />
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/instagram/default.svg" width="52" height="40" alt="instagram logo"  />
-  <img src="https://raw.githubusercontent.com/maurodesouza/profile-readme-generator/master/src/assets/icons/social/gmail/default.svg" width="52" height="40" alt="gmail logo"  />
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rafaeldeoliveira87/Rafaeldeoliveira87/Output/pacman-contribution-graph-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Rafaeldeoliveira87/Rafaeldeoliveira87/Output/pacman-contribution-graph.svg">
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/Rafaeldeoliveira87/Rafaeldeoliveira87/Output/pacman-contribution-graph.svg">
+</picture>
 
 ###
